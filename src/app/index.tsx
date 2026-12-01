@@ -1,13 +1,17 @@
-import RedSocial from "@/components/RedSocial";
+import Descripciones from "@/components/Descripciones";
+import Encabezado from "@/components/Encabezado";
+import Imagen from "@/components/Imagen";
+import RedesSociales from "@/components/RedesSociales";
 import { ThemedView } from "@/components/themed-view";
 import { StyleSheet } from "react-native";
 
 export default function HomeScreen() {
   return (
     <ThemedView style={styles.container}>
-      <RedSocial icono={require("@/assets/images/IcoTwitter.png")} />
-      <RedSocial icono={require("@/assets/images/IcoFacebook.png")} />
-      <RedSocial icono={require("@/assets/images/IcoInstagram.png")} />
+      <Encabezado></Encabezado>
+      <Imagen></Imagen>
+      <Descripciones></Descripciones>
+      <RedesSociales></RedesSociales>
     </ThemedView>
   );
 }
@@ -17,7 +21,7 @@ const styles = StyleSheet.create({
     marginTop: 100,
     justifyContent: "center",
     alignItems: "center",
-    flexDirection: "row",
+    flexDirection: "column",
     gap: 36,
   },
 });
