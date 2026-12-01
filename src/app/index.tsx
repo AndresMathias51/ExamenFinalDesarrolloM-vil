@@ -1,22 +1,13 @@
-import Descripcion from "@/components/Descripcion";
+import RedSocial from "@/components/RedSocial";
 import { ThemedView } from "@/components/themed-view";
 import { StyleSheet } from "react-native";
 
 export default function HomeScreen() {
   return (
     <ThemedView style={styles.container}>
-      <Descripcion
-        icono={require("@/assets/images/IcoUbicacion.png")}
-        texto="Connaught Place, Delhi, 110001"
-      ></Descripcion>
-      <Descripcion
-        icono={require("@/assets/images/IcoReloj.png")}
-        texto="08-00 to 22-00 ,  All days of week"
-      ></Descripcion>
-      <Descripcion
-        icono={require("@/assets/images/IcoTelefono.png")}
-        texto="1800-420-8400"
-      ></Descripcion>
+      <RedSocial icono={require("@/assets/images/IcoTwitter.png")} />
+      <RedSocial icono={require("@/assets/images/IcoFacebook.png")} />
+      <RedSocial icono={require("@/assets/images/IcoInstagram.png")} />
     </ThemedView>
   );
 }
@@ -26,7 +17,7 @@ const styles = StyleSheet.create({
     marginTop: 100,
     justifyContent: "center",
     alignItems: "center",
-    flexDirection: "column",
-    gap: 0,
+    flexDirection: "row",
+    gap: 36,
   },
 });
